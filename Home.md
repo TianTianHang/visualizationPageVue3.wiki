@@ -1,1 +1,1 @@
-Welcome to the visualizationPageVue3 wiki!
+<h1>Welcome to the visualizationPageVue3 wiki!</h1>
